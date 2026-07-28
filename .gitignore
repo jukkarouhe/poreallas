@@ -1,0 +1,13 @@
+# MkDocsin rakentama sivusto
+site/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Editorit
+.vscode/
+.idea/

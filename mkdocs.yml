@@ -1,0 +1,58 @@
+site_name: Porealtaan huoltokansio
+site_description: Delfin Atlantic SR-809C -ulkoporealtaan huoltokansio
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: fi
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Vaihda tummaan tilaan
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Vaihda vaaleaan tilaan
+  features:
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: fi
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Etusivu: index.md
+  - Dokumentointiperiaatteet: 00-dokumentointiperiaatteet.md
+  - Perustiedot: 01-perustiedot.md
+  - Käyttöönotto: 02-kayttoonotto.md
+  - Viikoittainen huolto: 03-viikoittainen-huolto.md
+  - Vedenhoito: 04-vedenhoito.md
+  - Suodattimen huolto: 05-suodattimen-huolto.md
+  - Vedenvaihto: 06-vedenvaihto.md
+  - Talvikäyttö: 07-talvikaytto.md
+  - Vianetsintä: 08-vianetsinta.md
+  - Huoltoloki: 09-huoltoloki.md
+  - Kemikaalit: 10-kemikaalit.md
+  - Tekniset tiedot: 11-tekniset-tiedot.md
+  - Yhteystiedot ja liitteet: 12-yhteystiedot-ja-liitteet.md
