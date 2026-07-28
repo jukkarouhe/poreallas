@@ -2,7 +2,7 @@
 title: "Project Instructions"
 description: "Projektin tavoitteet, kehitysperiaatteet ja työskentelytapa."
 document_id: "PROJECT_INSTRUCTIONS"
-version: "1.1"
+version: "1.2"
 status: "Approved"
 author: "Jukka & ChatGPT"
 category: "Project Documentation"
@@ -115,11 +115,13 @@ HTML-sivuja ei muokata käsin.
 
 ## 4.3 Varmuuskopiointi
 
-Projektin ensisijainen varmuuskopio sijaitsee käyttäjän OneDrive-kansiossa.
+Projektin ensisijainen varmuuskopio on GitHub-repositorio.
 
-GitHub toimii versionhallinnan ja julkaisemisen välineenä, mutta ei korvaa erillistä varmuuskopiota.
+GitHub säilyttää lähdetiedostojen lisäksi koko muutoshistorian.
 
-Kaikki tärkeät dokumentit, kuvat ja liitteet säilytetään myös paikallisesti.
+Projektikansiota ei säilytetä pilvisynkronoidussa hakemistossa. Git ja pilvisynkronointi seuraavat samoja tiedostoja eri tahtiin, mikä voi vaurioittaa versiohistoriaa.
+
+Johdettuja tuloksia ei varmuuskopioida. Virtuaaliympäristö rakennetaan tiedostosta `requirements.txt` ja sivusto lähdetiedostoista.
 
 ---
 
@@ -130,23 +132,28 @@ Projektissa pyritään käyttämään mahdollisimman selkeää hakemistorakennet
 Suositeltu rakenne:
 
 ```text
-Huoltokansio/
+poreallas/
 │
 ├── docs/
+│   ├── index.md
 │   ├── 00-dokumentointiperiaatteet.md
 │   ├── 01-perustiedot.md
 │   ├── ...
-│   └── 12-yhteystiedot-ja-liitteet.md
-│
-├── images/
+│   ├── 12-yhteystiedot-ja-liitteet.md
+│   ├── images/
+│   └── stylesheets/
+│       └── extra.css
 │
 ├── attachments/
 │
 ├── README.md
-├── PROJECT.md
-├── PROJECT_INSTRUCTIONS.md
-├── ROADMAP.md
-├── CHANGELOG.md
+├── project.md
+├── project_instructions.md
+├── instructions-field.md
+├── roadmap.md
+├── changelog.md
+├── requirements.txt
+├── .gitignore
 └── mkdocs.yml
 ```
 
@@ -362,4 +369,5 @@ Tämä mahdollistaa sen, että sama sisältö voidaan tulevaisuudessa julkaista 
 |--------|---------|--------|
 | 1.0 | 2026-07-27 | Ensimmäinen hyväksytty versio. |
 | 1.1 | 2026-07-28 | Lisätty maininta tiivistelmästä `instructions-field.md` lukuun 4.1. |
+| 1.2 | 2026-07-28 | Varmuuskopiointi (4.3) muutettu GitHubiin. Hakemistorakenne (5) päivitetty vastaamaan toteutusta. |
 

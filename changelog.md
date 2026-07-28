@@ -81,6 +81,15 @@ Käytettävät tyypit ovat seuraavat.
 
 | Tyyppi | Kohde | Muutos |
 |--------|-------|--------|
+| Muutos | README, project, project_instructions, roadmap, 12 | Varmuuskopiointi, näkyvyys, hakemistorakenne ja julkaisutiedot päivitetty julkaisun jälkeen. |
+| Lisäys | Projekti | Sivusto julkaistu osoitteessa `https://jukkarouhe.github.io/poreallas/`. Julkaisutapa on manuaalinen komennolla `mkdocs gh-deploy`. |
+| Lisäys | Projekti | GitHub Pages otettu käyttöön haarasta `gh-pages`. |
+| Lisäys | Projekti | Repositorio `jukkarouhe/poreallas` luotu julkisena. Ensimmäinen lähetys tehty. |
+| Lisäys | .gitignore | Tiedosto laadittu. Kansio `site` ja `.DS_Store` rajattu versionhallinnan ulkopuolelle. |
+| Lisäys | Projekti | Versionhallinta otettu käyttöön. Projektikansio siirretty OneDrivesta polkuun `~/Projects/poreallas`. |
+| Lisäys | requirements.txt | Ohjelmistoversiot lukittu tiedostoon. |
+| Lisäys | mkdocs.yml, docs/index.md | Sivuston asetukset ja etusivu laadittu. |
+| Lisäys | Projekti | MkDocs 1.6.1 ja Material for MkDocs 9.7.7 asennettu virtuaaliympäristöön `~/.venvs/mkdocs`. |
 | Muutos | README.md, project_instructions.md | Lisätty maininta dokumentista `instructions-field.md`. |
 | Korjaus | project_mini_instructions.md | Tiedosto nimetty uudelleen `instructions-field.md`. Lisätty YAML-lohko ja roolin kuvaus. |
 | Lisäys | changelog.md | Dokumentti laadittu ja hyväksytty versioksi 1.0. |

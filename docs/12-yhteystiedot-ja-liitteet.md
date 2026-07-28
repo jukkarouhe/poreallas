@@ -2,7 +2,7 @@
 title: "12 – Yhteystiedot ja liitteet"
 description: "Huolto- ja yhteystiedot, tärkeät asiakirjat, verkkolinkit ja liitteet."
 document_id: "12"
-version: "1.0"
+version: "1.1"
 status: "Approved"
 author: "Jukka & ChatGPT"
 category: "Huoltokansio"
@@ -134,14 +134,15 @@ Kansiorakenne on suositus ja sitä voidaan muokata omien tarpeiden mukaan.
 
 # 7 Varmuuskopiointi
 
-Huoltokansion säilymisen varmistamiseksi suositellaan:
+Huoltokansio säilytetään GitHub-repositoriossa, joka toimii sen varmuuskopiona.
 
-- tallennusta OneDriveen tai vastaavaan pilvipalveluun
-- automaattista synkronointia
-- vähintään yhtä ylimääräistä varmuuskopiota
-- tärkeiden valokuvien säilyttämistä alkuperäisellä tarkkuudella
+Varmista säilyminen seuraavasti:
 
-Huoltolokin säännöllinen varmuuskopiointi on erityisen suositeltavaa.
+- tallenna muutokset versionhallintaan aina muokkauksen jälkeen
+- säilytä valokuvat alkuperäisellä tarkkuudella
+- säilytä liitteet samassa hakemistorakenteessa
+
+Huoltolokin merkinnät kannattaa tallentaa mahdollisimman pian kirjaamisen jälkeen.
 
 ---
 
@@ -193,3 +194,4 @@ Dokumentin rakenne pyritään säilyttämään muuttumattomana.
 | Versio | Päivämäärä | Muutos | Tekijä |
 |---------|------------|---------|---------|
 | 1.0 | 2026-07-28 | Ensimmäinen julkaisu | Jukka & ChatGPT |
+| 1.1 | 2026-07-28 | Luku 7 päivitetty: varmuuskopiointi GitHubiin. | Jukka & Claude |

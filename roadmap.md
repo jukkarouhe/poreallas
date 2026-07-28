@@ -2,7 +2,7 @@
 title: "Roadmap"
 description: "Huoltokansio-projektin vaiheet, tehtävät ja etenemisen seuranta."
 document_id: "ROADMAP"
-version: "1.0"
+version: "1.1"
 status: "Approved"
 author: "Jukka & Claude"
 category: "Project Documentation"
@@ -100,10 +100,10 @@ Tämä vaihe sisältää ohjelmistojen asennuksia. Jokainen asennusvaihe käydä
 
 | Tehtävä | Tila |
 |---------|------|
-| Pythonin asennuksen tarkistaminen | Avoin |
-| MkDocsin asennus | Avoin |
-| Material for MkDocs -teeman asennus | Avoin |
-| Asennettujen versioiden kirjaaminen | Avoin |
+| Pythonin asennuksen tarkistaminen | Valmis |
+| MkDocsin asennus | Valmis |
+| Material for MkDocs -teeman asennus | Valmis |
+| Asennettujen versioiden kirjaaminen | Valmis |
 
 MkDocs edellyttää Pythonia. Asennetut versionumerot kirjataan dokumenttiin `README.md`, kun asennus on tehty ja testattu.
 
@@ -111,19 +111,19 @@ MkDocs edellyttää Pythonia. Asennetut versionumerot kirjataan dokumenttiin `RE
 
 | Tehtävä | Tila |
 |---------|------|
-| Hakemistorakenteen luominen | Avoin |
-| Dokumenttien siirto hakemistoon `docs/` | Avoin |
-| Tiedoston `mkdocs.yml` laatiminen | Avoin |
-| Etusivun `index.md` laatiminen | Avoin |
-| Navigaation määrittely | Avoin |
-| Paikallisen esikatselun testaus | Avoin |
+| Hakemistorakenteen luominen | Valmis |
+| Dokumenttien siirto hakemistoon `docs/` | Valmis |
+| Tiedoston `mkdocs.yml` laatiminen | Valmis |
+| Etusivun `index.md` laatiminen | Valmis |
+| Navigaation määrittely | Valmis |
+| Paikallisen esikatselun testaus | Valmis |
 
 ## 5.3 Ulkoasu ja toiminnot
 
 | Tehtävä | Tila |
 |---------|------|
-| Teeman perusasetukset | Avoin |
-| Hakutoiminnon käyttöönotto | Avoin |
+| Teeman perusasetukset | Valmis |
+| Hakutoiminnon käyttöönotto | Valmis |
 | Tyylitiedoston `extra.css` laatiminen | Avoin |
 | Kuvien lisääminen dokumentteihin | Avoin |
 
@@ -131,13 +131,13 @@ MkDocs edellyttää Pythonia. Asennetut versionumerot kirjataan dokumenttiin `RE
 
 | Tehtävä | Tila |
 |---------|------|
-| Gitin asennus | Avoin |
-| GitHub-tilin valmistelu | Avoin |
-| Repositorion luominen | Avoin |
-| Tiedoston `.gitignore` laatiminen | Avoin |
-| Ensimmäinen julkaisu GitHubiin | Avoin |
-| GitHub Pagesin käyttöönotto | Avoin |
-| Julkaisuosoitteen kirjaaminen README:hen | Avoin |
+| Gitin asennus | Valmis |
+| GitHub-tilin valmistelu | Valmis |
+| Repositorion luominen | Valmis |
+| Tiedoston `.gitignore` laatiminen | Valmis |
+| Ensimmäinen julkaisu GitHubiin | Valmis |
+| GitHub Pagesin käyttöönotto | Valmis |
+| Julkaisuosoitteen kirjaaminen README:hen | Valmis |
 
 ## 5.5 Vaiheen 2 hyväksymiskriteerit
 
@@ -190,14 +190,30 @@ Näitä tietoja ei arvioida eikä täydennetä muistista.
 
 # 8 Avoimet päätökset
 
-Seuraavat asiat on päätettävä ennen vaihetta 2.
+## 8.1 Ratkaistut päätökset
+
+| Päätös | Ratkaisu | Päivämäärä |
+|--------|----------|------------|
+| GitHub-repositorion nimi | `poreallas` | 2026-07-28 |
+| Repositorion näkyvyys | Julkinen | 2026-07-28 |
+| Julkaisutapa | Manuaalinen, `mkdocs gh-deploy` | 2026-07-28 |
+| Virtuaaliympäristön sijainti | Jaettu, `~/.venvs/mkdocs` | 2026-07-28 |
+| Projektikansion sijainti | `~/Projects/poreallas`, ei pilvisynkronoinnissa | 2026-07-28 |
+| Tunnistautuminen GitHubiin | SSH-avain | 2026-07-28 |
+
+## 8.2 Avoimet päätökset
 
 | Päätös | Vaikutus |
 |--------|----------|
-| GitHub-repositorion nimi | Julkaisuosoite |
-| Repositorion näkyvyys | Yksityinen vai julkinen |
-| Julkaisutapa | Manuaalinen vai automaattinen |
 | Kuvien lisäysjärjestys | Työn laajuus vaiheessa 2 |
+| Huomautusten esitystapa | Lainaus vai värillinen laatikko |
+
+## 8.3 Seurattavat asiat
+
+| Asia | Seuranta |
+|------|----------|
+| MkDocs 2.0 ei ole yhteensopiva Material-teeman kanssa | Arvioidaan julkaisujärjestelmän tilanne uudelleen 2027 |
+| MkDocs 1.x on ylläpitämätön | Versiot on lukittu tiedostoon `requirements.txt` |
 
 ---
 
@@ -241,3 +257,4 @@ Tämä on tietoinen poikkeus dokumentointistandardista.
 | Versio | Päivämäärä | Muutos | Tekijä |
 |--------|------------|--------|--------|
 | 1.0 | 2026-07-28 | Ensimmäinen hyväksytty versio | Jukka & Claude |
+| 1.1 | 2026-07-28 | Luku 8 jaettu osiin 8.1–8.3. Lisätty ratkaistut päätökset ja seurattavat asiat. | Jukka & Claude |

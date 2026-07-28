@@ -2,7 +2,7 @@
 title: "README"
 description: "Huoltokansio-projektin yleiskuvaus ja lukuohje."
 document_id: "README"
-version: "1.1"
+version: "1.2"
 status: "Approved"
 author: "Jukka & Claude"
 category: "Project Documentation"
@@ -93,6 +93,8 @@ Huoltokansio/
 ├── instructions-field.md
 ├── roadmap.md
 ├── changelog.md
+├── requirements.txt
+├── .gitignore
 └── mkdocs.yml
 ```
 
@@ -116,14 +118,54 @@ HTML-tiedostoja ei muokata käsin. Kaikki HTML generoidaan Markdown-tiedostoista
 
 # 6 Paikallinen käyttö
 
-Tämä osio täydennetään projektin vaiheessa 2, kun MkDocs on asennettu ja määritetty.
+## 6.1 Ohjelmistoversiot
 
-Osioon kirjataan tällöin:
+Sivusto on rakennettu ja testattu seuraavilla versioilla.
 
-- vaaditut ohjelmistoversiot
-- asennuskomennot
-- paikallisen esikatselun käynnistäminen
-- sivuston rakentaminen
+| Ohjelmisto | Versio |
+|------------|--------|
+| Python | 3.14.0 |
+| pip | 26.1.2 |
+| MkDocs | 1.6.1 |
+| Material for MkDocs | 9.7.7 |
+
+Kaikkien pakettien tarkat versiot on lukittu tiedostoon `requirements.txt`.
+
+## 6.2 Ympäristön rakentaminen
+
+Ohjelmistot asennetaan erilliseen virtuaaliympäristöön. Ympäristöä ei varmuuskopioida, koska se rakennetaan uudelleen tiedostosta `requirements.txt`.
+
+```bash
+python3 -m venv ~/.venvs/mkdocs
+source ~/.venvs/mkdocs/bin/activate
+pip install -r requirements.txt
+```
+
+## 6.3 Esikatselu
+
+Ota ympäristö käyttöön ja käynnistä esikatselupalvelin.
+
+```bash
+source ~/.venvs/mkdocs/bin/activate
+cd ~/Projects/poreallas
+mkdocs serve
+```
+
+Sivusto on tämän jälkeen luettavissa osoitteessa `http://127.0.0.1:8000`.
+
+Palvelin päivittää selaimen automaattisesti, kun tallennat Markdown-tiedoston.
+
+Lopeta palvelin näppäinyhdistelmällä `Ctrl + C`.
+
+## 6.4 Sivuston rakentaminen
+
+Komento rakentaa sivuston kansioon `site` julkaisematta sitä.
+
+```bash
+mkdocs build
+```
+
+Kansiota `site` ei ylläpidetä eikä versionhallita.
 
 ---
 
@@ -137,7 +179,43 @@ Julkaisuketju on:
 Markdown → MkDocs → Material for MkDocs → GitHub Pages
 ```
 
-Julkaisuosoite täydennetään, kun sivusto on julkaistu.
+Sivusto on julkaistu osoitteessa:
+
+```text
+https://jukkarouhe.github.io/poreallas/
+```
+
+## 7.1 Julkaisukomento
+
+Julkaisu tehdään manuaalisesti. Ota ympäristö käyttöön, siirry projektikansioon ja aja komento.
+
+```bash
+mkdocs gh-deploy
+```
+
+Komento rakentaa sivuston, lähettää sen haaraan `gh-pages` ja julkaisee sen GitHub Pagesissa.
+
+## 7.2 Julkaisujärjestys
+
+Lähetä ensin lähdetiedostot ja julkaise vasta sen jälkeen.
+
+```bash
+git add .
+git commit -m "Kuvaus muutoksesta"
+git push
+mkdocs gh-deploy
+```
+
+Muista julkaista erikseen. Pelkkä `git push` ei päivitä sivustoa.
+
+## 7.3 Haarat
+
+| Haara | Sisältö |
+|-------|---------|
+| `main` | Markdown-lähdetiedostot |
+| `gh-pages` | Rakennettu HTML-sivusto |
+
+Haaraa `gh-pages` ei muokata käsin. Komento `mkdocs gh-deploy` ylläpitää sitä automaattisesti.
 
 ---
 
@@ -157,17 +235,35 @@ Tarkemmat säännöt on kuvattu dokumentissa [00-dokumentointiperiaatteet.md](do
 
 # 9 Varmuuskopiointi
 
-Projektin ensisijainen varmuuskopio sijaitsee OneDrivessa.
+Projektin ensisijainen varmuuskopio on GitHub-repositorio.
 
-GitHub toimii versionhallinnan ja julkaisemisen välineenä. Se ei korvaa erillistä varmuuskopiota.
+GitHub säilyttää lähdetiedostojen lisäksi koko muutoshistorian, joten aiempaan versioon voidaan aina palata.
+
+| Kohde | Varmuuskopioidaan |
+|-------|-------------------|
+| Markdown-tiedostot | GitHub |
+| Kuvat ja liitteet | GitHub |
+| Virtuaaliympäristö | Ei, rakennetaan `requirements.txt`-tiedostosta |
+| Kansio `site` | Ei, rakennetaan lähdetiedostoista |
+
+Projektikansiota ei säilytetä pilvisynkronoidussa hakemistossa. Git ja pilvisynkronointi seuraavat samoja tiedostoja eri tahtiin, mikä voi vaurioittaa versiohistoriaa.
+
+Halutessasi voit ottaa lisäkopion muualle. Kopioi tällöin vain lähdetiedostot ilman kansiota `.git`.
 
 ---
 
 # 10 Käyttöoikeus
 
-Tämä on yksityinen dokumentaatioprojekti.
+Repositorio on julkinen, koska GitHub Pages edellyttää sitä ilmaisella tilillä.
 
-Sisältöä ei ole tarkoitettu yleiseen jakeluun ilman omistajan lupaa.
+Huoltokansio on laadittu omaan käyttöön. Sitä ei ole tarkoitettu yleiseen jakeluun, eikä sen sisältöä ylläpidetä muiden käyttöä varten.
+
+Koska sisältö on julkisesti luettavissa, huoltokansioon ei kirjata:
+
+- henkilökohtaisia yhteystietoja
+- osoitetietoja
+- kiinteistön tunnistetietoja
+- valokuvia, joista kiinteistö on tunnistettavissa
 
 ---
 
@@ -177,3 +273,4 @@ Sisältöä ei ole tarkoitettu yleiseen jakeluun ilman omistajan lupaa.
 |--------|------------|--------|--------|
 | 1.0 | 2026-07-28 | Ensimmäinen hyväksytty versio | Jukka & Claude |
 | 1.1 | 2026-07-28 | Lisätty dokumentti `instructions-field.md` lukuun 3 ja hakemistorakenteeseen. | Jukka & Claude |
+| 1.2 | 2026-07-28 | Täydennetty luvut 6 ja 7 julkaisun jälkeen. Varmuuskopiointi (9) muutettu GitHubiin. Käyttöoikeus (10) päivitetty julkiseksi. | Jukka & Claude |

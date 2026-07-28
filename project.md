@@ -2,7 +2,7 @@
 title: "Project"
 description: "Huoltokansio-projektin lyhyt esittely ja perustiedot."
 document_id: "PROJECT"
-version: "1.0"
+version: "1.1"
 status: "Approved"
 author: "Jukka & Claude"
 category: "Project Documentation"
@@ -33,7 +33,7 @@ Huoltokansio kokoaa yhteen altaan perustiedot, käyttöohjeet, huolto-ohjeet ja 
 
 Sisältö kirjoitetaan Markdown-muodossa ja julkaistaan staattisena dokumentaatiosivustona.
 
-Projekti on yksityinen.
+Repositorio on julkinen. Huoltokansio on laadittu omaan käyttöön.
 
 ---
 
@@ -47,8 +47,8 @@ Projekti on yksityinen.
 | Kohteen sijainti | Tahko |
 | Dokumentaation kieli | Suomi |
 | Aloitettu | 2026-07-23 |
-| Nykyinen vaihe | Vaihe 1 |
-| Näkyvyys | Yksityinen |
+| Nykyinen vaihe | Vaihe 2 |
+| Näkyvyys | Julkinen |
 
 ---
 
@@ -88,7 +88,7 @@ Huoltokansio on tarkoitettu seuraaville lukijoille.
 
 # 7 Nykytila
 
-Projekti on vaiheessa 1. Huoltokansion sisältö on kirjoitettu ja hyväksytty.
+Projekti on vaiheessa 2. Sivusto on julkaistu osoitteessa `https://jukkarouhe.github.io/poreallas/`.
 
 Ajantasainen tehtävätilanne on dokumentissa [roadmap.md](roadmap.md).
 
@@ -118,3 +118,4 @@ Tehtävien tilaa ei kirjata tähän dokumenttiin.
 | Versio | Päivämäärä | Muutos | Tekijä |
 |--------|------------|--------|--------|
 | 1.0 | 2026-07-28 | Ensimmäinen hyväksytty versio | Jukka & Claude |
+| 1.1 | 2026-07-28 | Näkyvyys muutettu julkiseksi. Nykytila päivitetty julkaisun jälkeen. | Jukka & Claude |
